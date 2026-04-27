@@ -1,0 +1,75 @@
+name: ninth_learning_app
+description: 第九类深度学习法 - 高效预习学习方法培训软件
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # 状态管理
+  provider: ^6.1.1
+  
+  # UI组件
+  cupertino_icons: ^1.0.6
+  flutter_svg: ^2.0.9
+  cached_network_image: ^3.3.1
+  
+  # 视频播放
+  video_player: ^2.8.2
+  chewie: ^1.7.4
+  
+  # 数据存储
+  shared_preferences: ^2.2.2
+  sqflite: ^2.3.2
+  path_provider: ^2.1.2
+  
+  # 网络请求
+  dio: ^5.4.0
+  
+  # 工具类
+  intl: ^0.18.1
+  uuid: ^4.2.2
+  
+  # 图表
+  fl_chart: ^0.66.0
+  
+  # 进度指示器
+  percent_indicator: ^4.2.3
+  
+  # 翻转卡片
+  flip_card: ^0.7.0
+  
+  # 本地通知
+  flutter_local_notifications: ^16.3.0
+  
+  # 分享
+  share_plus: ^7.2.1
+  
+  # PDF导出
+  pdf: ^3.10.7
+  printing: ^5.11.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/videos/
+  
+  fonts:
+    - family: SourceHanSansCN
+      fonts:
+        - asset: assets/fonts/SourceHanSansCN-Regular.otf
+        - asset: assets/fonts/SourceHanSansCN-Medium.otf
+          weight: 500
+        - asset: assets/fonts/SourceHanSansCN-Bold.otf
+          weight: 700
